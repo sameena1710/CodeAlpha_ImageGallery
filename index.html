@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>My Image Gallery</h1>
+        <p>Explore the beauty of nature, beaches and mountains</p>
+    </header>
+
+    <main class="container">
+
+        <nav class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="beaches">Beaches</button>
+            <button class="filter-btn" data-filter="mountains">Mountains</button>
+            <button class="filter-btn" data-filter="enfield">Royal Enfield</button>
+        </nav>
+
+        <section class="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img.1.jpg" alt="Green landscape">
+                <div class="caption">Golden Nature</div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img2.jpg" alt="Sunset meadow">
+                <div class="caption">Sunset Dreams</div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img3.jpg" alt="Mountain lake">
+                <div class="caption">Peaceful Lake</div>
+            </div>
+
+            <div class="gallery-item" data-category="enfield">
+                <img src="images/img4.jpg" alt="Royal Enfield motorcycle in forest">
+                <div class="caption">Classic Legend</div>
+            </div>
+
+            <div class="gallery-item" data-category="enfield">
+                <img src="images/img5.jpg" alt="Motorcycle on mountain road">
+                <div class="caption">Pure Motorcycling</div>
+            </div>
+
+            <div class="gallery-item" data-category="beaches">
+                <img src="images/img6.jpg" alt="Blue beach">
+                <div class="caption">Ocean Beauty</div>
+            </div>
+
+            <div class="gallery-item" data-category="beaches">
+                <img src="images/img7.jpg" alt="Beach with cloudy sky">
+                <div class="caption">Ocean Therapy</div>
+            </div>
+
+            <div class="gallery-item" data-category="mountains">
+                <img src="images/img8.jpg" alt="Snow covered mountain">
+                <div class="caption">Mountain Dreams</div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img9.jpg" alt="Green mountain valley">
+                <div class="caption">Into the Wild</div>
+            </div>
+
+            <div class="gallery-item" data-category="mountains">
+                <img src="images/img10.jpg" alt="Snowy mountain range">
+                <div class="caption">Above the Clouds</div>
+            </div>
+
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn" id="prevBtn">&#10094;</button>
+        <img id="lightboxImg" src="" alt="Selected image">
+        <button class="nav-btn" id="nextBtn">&#10095;</button>
+        <p id="imageCounter"></p>
+    </div>
+
+    <footer>
+        <p>Created for CodeAlpha Frontend Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
